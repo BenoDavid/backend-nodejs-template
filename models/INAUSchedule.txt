@@ -1,0 +1,30 @@
+'use strict';
+const { Model } = require('sequelize');
+module.exports = (sequelize, DataTypes) => {
+  class INAUSchedule extends Model {
+    static associate(models) {
+
+
+    }
+  }
+
+  INAUSchedule.init({
+    id: { type: DataTypes.INTEGER, primaryKey: true, autoIncrement: true },
+    scheduledDate: { type: DataTypes.DATE },
+    auditDate: { type: DataTypes.DATE },
+    status: { type: DataTypes.STRING },
+    facility: { type: DataTypes.STRING },
+    data: { type: DataTypes.TEXT },
+    scheduledBy: { type: DataTypes.STRING },
+    title: { type: DataTypes.STRING },
+    section: { type: DataTypes.STRING },
+
+  }, {
+    sequelize,
+    modelName: 'INAUSchedule',
+    tableName: 'INAUSchedules',
+    timestamps: false
+  });
+
+  return INAUSchedule;
+};

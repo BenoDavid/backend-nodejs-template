@@ -1,0 +1,15 @@
+// src/controllers/INAUScheduleController.js
+const db = require('../models');
+const BaseController = require('./BaseController');
+const {INAUSchedule } = db.sequelizeDb2.models; // adjust if using a different sequelize instance
+
+class INAUScheduleController extends BaseController {
+  constructor() {
+    super(INAUSchedule);
+  }
+
+
+
+}
+
+module.exports = new INAUScheduleController();

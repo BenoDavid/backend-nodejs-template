@@ -1,0 +1,7 @@
+// src/routes/BIAAPMCommonInvoiceLineRouter.js
+const BIAAPMCommonInvoiceLineController = require('../controllers/BIAAPMCommonInvoiceLineController');
+const BaseRouter = require('./BaseRouter');
+
+const BIAAPMCommonInvoiceLineRouter = new BaseRouter(BIAAPMCommonInvoiceLineController);
+
+module.exports = BIAAPMCommonInvoiceLineRouter.getRouter();
